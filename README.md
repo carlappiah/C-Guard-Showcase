@@ -62,3 +62,34 @@ Cyber Forensics | Networking | Cybersecurity
 
 C-Guard
 Detect. Investigate. Preserve. Protect.
+
+## Platform Screenshots
+
+Screenshots from my local development and testing environment. Sensitive information has been concealed.
+
+![C-Guard interface](screenshots/download.png)
+
+![C-Guard interface](screenshots/download-1.png)
+
+![C-Guard interface](screenshots/download-2.png)
+
+![C-Guard interface](screenshots/download-3.png)
+
+![C-Guard interface](screenshots/download-4.png)
+
+![C-Guard interface](screenshots/download-5.png)
+
+![C-Guard interface](screenshots/download-6.png)
+
+![C-Guard interface](screenshots/download-7.png)
+
+![C-Guard interface](screenshots/download-8.png)
+
+![C-Guard interface](screenshots/download-9.png)
+
+![C-Guard interface](screenshots/download-10.png)
+
+![C-Guard interface](screenshots/download-11.png)
+
+![C-Guard interface](screenshots/download-12.png)
+
